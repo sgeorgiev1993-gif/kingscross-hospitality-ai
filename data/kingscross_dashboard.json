@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-29T23:29:08Z",
+  "timestamp": "2026-11-30T05:03:23Z",
   "context": {
     "holiday_phase": "normal",
-    "date": "2026-11-29",
-    "hour": 23
+    "date": "2026-11-30",
+    "hour": 5
   },
   "weather": {
-    "temperature_C": 7.91,
-    "windspeed_kmh": 2.2,
+    "temperature_C": 8.4,
+    "windspeed_kmh": 3.8,
     "condition": "Clouds"
   },
   "tfl": [
@@ -24,12 +24,12 @@
     {
       "name": "Circle",
       "mode": "tube",
-      "status": "Part Closure"
+      "status": "Suspended"
     },
     {
       "name": "District",
       "mode": "tube",
-      "status": "Part Closure"
+      "status": "Good Service"
     },
     {
       "name": "DLR",
@@ -39,17 +39,17 @@
     {
       "name": "Hammersmith & City",
       "mode": "tube",
-      "status": "Planned Closure"
+      "status": "Suspended"
     },
     {
       "name": "Jubilee",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Liberty",
       "mode": "overground",
-      "status": "Planned Closure"
+      "status": "Good Service"
     },
     {
       "name": "Lioness",
@@ -59,7 +59,7 @@
     {
       "name": "Metropolitan",
       "mode": "tube",
-      "status": "Part Closure"
+      "status": "Good Service"
     },
     {
       "name": "Mildmay",
@@ -89,7 +89,7 @@
     {
       "name": "Waterloo & City",
       "mode": "tube",
-      "status": "Planned Closure"
+      "status": "Service Closed"
     },
     {
       "name": "Weaver",
@@ -99,21 +99,21 @@
     {
       "name": "Windrush",
       "mode": "overground",
-      "status": "Part Closure"
+      "status": "Good Service"
     }
   ],
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 100,
+    "transit": 64,
     "leisure": 35,
     "dining": 30
   },
   "transit_pressure": {
-    "score": 100,
-    "level": "High",
+    "score": 64,
+    "level": "Medium",
     "drivers": [
-      "8 disrupted lines"
+      "3 disrupted lines"
     ]
   }
 }
