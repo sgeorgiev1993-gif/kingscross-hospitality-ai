@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-11-30T17:44:50Z",
+  "timestamp": "2026-12-01T08:04:23Z",
   "context": {
     "holiday_phase": "normal",
-    "date": "2026-11-30",
-    "hour": 17
+    "date": "2026-12-01",
+    "hour": 8
   },
   "weather": {
-    "temperature_C": 12.14,
-    "windspeed_kmh": 8.1,
-    "condition": "Clouds"
+    "temperature_C": 11.49,
+    "windspeed_kmh": 7.6,
+    "condition": "Rain"
   },
   "tfl": [
     {
@@ -19,7 +19,7 @@
     {
       "name": "Central",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Circle",
@@ -34,7 +34,7 @@
     {
       "name": "DLR",
       "mode": "dlr",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Hammersmith & City",
@@ -44,7 +44,7 @@
     {
       "name": "Jubilee",
       "mode": "tube",
-      "status": "Severe Delays"
+      "status": "Good Service"
     },
     {
       "name": "Liberty",
@@ -74,17 +74,17 @@
     {
       "name": "Piccadilly",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Part Suspended"
     },
     {
       "name": "Suffragette",
       "mode": "overground",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Victoria",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Waterloo & City",
@@ -105,16 +105,16 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 100,
+    "transit": 92,
     "leisure": 35,
     "dining": 30
   },
   "transit_pressure": {
-    "score": 100,
+    "score": 92,
     "level": "High",
     "drivers": [
       "Rush hour",
-      "6 disrupted lines"
+      "4 disrupted lines"
     ]
   }
 }
