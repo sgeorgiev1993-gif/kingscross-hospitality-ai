@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-01T08:04:23Z",
+  "timestamp": "2026-12-02T06:17:43Z",
   "context": {
     "holiday_phase": "normal",
-    "date": "2026-12-01",
-    "hour": 8
+    "date": "2026-12-02",
+    "hour": 6
   },
   "weather": {
-    "temperature_C": 11.49,
-    "windspeed_kmh": 7.6,
-    "condition": "Rain"
+    "temperature_C": 12.95,
+    "windspeed_kmh": 6.17,
+    "condition": "Clouds"
   },
   "tfl": [
     {
@@ -34,7 +34,7 @@
     {
       "name": "DLR",
       "mode": "dlr",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Hammersmith & City",
@@ -105,16 +105,15 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 92,
+    "transit": 64,
     "leisure": 35,
     "dining": 30
   },
   "transit_pressure": {
-    "score": 92,
-    "level": "High",
+    "score": 64,
+    "level": "Medium",
     "drivers": [
-      "Rush hour",
-      "4 disrupted lines"
+      "3 disrupted lines"
     ]
   }
 }
