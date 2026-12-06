@@ -1,31 +1,31 @@
 {
   "total_anomalies": 500,
   "date_range": {
-    "start": "2026-08-11T21:34:32+00:00",
-    "end": "2026-12-05T21:01:15+00:00"
+    "start": "2026-08-11T22:31:13+00:00",
+    "end": "2026-12-06T02:52:05+00:00"
   },
   "by_type": {
-    "volatile_demand": 390,
+    "volatile_demand": 391,
     "prolonged_peak": 76,
-    "suppressed_demand": 34
+    "suppressed_demand": 33
   },
   "by_severity": {
-    "low": 390,
-    "medium": 106,
+    "low": 391,
+    "medium": 105,
     "high": 4
   },
   "by_persistence": {
-    "established": 344,
+    "established": 345,
     "emerging": 82,
-    "transient": 74
+    "transient": 73
   },
   "peak_hours": {
     "0": 32,
+    "2": 29,
     "5": 29,
-    "2": 28,
-    "21": 27,
     "23": 27,
-    "11": 26
+    "11": 26,
+    "21": 26
   },
   "top_drivers": {
     "fair_weather": 465,
@@ -41,8 +41,8 @@
     "most_common_driver": "fair_weather",
     "most_unstable_hours": [
       0,
-      5,
-      2
+      2,
+      5
     ],
     "data_quality_note": "Confidence reflects signal agreement, not ground truth. Seasonal period shows elevated volatility compared to normal weeks."
   }
