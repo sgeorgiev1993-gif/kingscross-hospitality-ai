@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-08T22:46:32Z",
+  "timestamp": "2026-12-09T07:18:59Z",
   "context": {
     "holiday_phase": "normal",
-    "date": "2026-12-08",
-    "hour": 22
+    "date": "2026-12-09",
+    "hour": 7
   },
   "weather": {
-    "temperature_C": 9.43,
-    "windspeed_kmh": 4.12,
-    "condition": "Clouds"
+    "temperature_C": 10.6,
+    "windspeed_kmh": 5.66,
+    "condition": "Rain"
   },
   "tfl": [
     {
       "name": "Bakerloo",
       "mode": "tube",
-      "status": "Part Suspended"
+      "status": "Good Service"
     },
     {
       "name": "Central",
       "mode": "tube",
-      "status": "Severe Delays"
+      "status": "Good Service"
     },
     {
       "name": "Circle",
@@ -54,12 +54,12 @@
     {
       "name": "Lioness",
       "mode": "overground",
-      "status": "Severe Delays"
+      "status": "Good Service"
     },
     {
       "name": "Metropolitan",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Mildmay",
@@ -74,7 +74,7 @@
     {
       "name": "Piccadilly",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Part Suspended"
     },
     {
       "name": "Suffragette",
@@ -105,15 +105,16 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 80,
+    "transit": 76,
     "leisure": 35,
     "dining": 30
   },
   "transit_pressure": {
-    "score": 80,
+    "score": 76,
     "level": "High",
     "drivers": [
-      "5 disrupted lines"
+      "Rush hour",
+      "2 disrupted lines"
     ]
   }
 }
