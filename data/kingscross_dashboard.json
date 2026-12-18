@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-18T10:52:38Z",
+  "timestamp": "2026-12-18T16:32:51Z",
   "context": {
     "holiday_phase": "normal",
     "date": "2026-12-18",
-    "hour": 10
+    "hour": 16
   },
   "weather": {
-    "temperature_C": 9.74,
-    "windspeed_kmh": 2,
-    "condition": "Clouds"
+    "temperature_C": 9.3,
+    "windspeed_kmh": 3.6,
+    "condition": "Clear"
   },
   "tfl": [
     {
       "name": "Bakerloo",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Severe Delays"
     },
     {
       "name": "Central",
@@ -29,7 +29,7 @@
     {
       "name": "District",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Severe Delays"
     },
     {
       "name": "DLR",
@@ -105,15 +105,16 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 56,
+    "transit": 84,
     "leisure": 35,
     "dining": 30
   },
   "transit_pressure": {
-    "score": 56,
-    "level": "Medium",
+    "score": 84,
+    "level": "High",
     "drivers": [
-      "2 disrupted lines"
+      "Rush hour",
+      "3 disrupted lines"
     ]
   }
 }
