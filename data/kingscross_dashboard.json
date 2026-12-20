@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T18:03:59Z",
+  "timestamp": "2026-12-20T22:00:26Z",
   "context": {
     "holiday_phase": "christmas_period",
     "date": "2026-12-20",
-    "hour": 18
+    "hour": 22
   },
   "weather": {
-    "temperature_C": 7.96,
-    "windspeed_kmh": 4.63,
+    "temperature_C": 7.62,
+    "windspeed_kmh": 3.09,
     "condition": "Clouds"
   },
   "tfl": [
@@ -19,7 +19,7 @@
     {
       "name": "Central",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Circle",
@@ -105,16 +105,15 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 84,
+    "transit": 56,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 84,
-    "level": "High",
+    "score": 56,
+    "level": "Medium",
     "drivers": [
-      "Rush hour",
-      "3 disrupted lines",
+      "2 disrupted lines",
       "Holiday phase: christmas_period"
     ]
   }
