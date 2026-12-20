@@ -1,8 +1,8 @@
 {
   "total_anomalies": 500,
   "date_range": {
-    "start": "2026-08-15T12:16:37+00:00",
-    "end": "2026-12-19T15:38:42+00:00"
+    "start": "2026-08-15T14:11:56+00:00",
+    "end": "2026-12-20T07:21:11+00:00"
   },
   "by_type": {
     "volatile_demand": 396,
@@ -29,7 +29,8 @@
   },
   "top_drivers": {
     "fair_weather": 462,
-    "transport_disruption": 441
+    "transport_disruption": 440,
+    "holiday_phase:christmas_period": 1
   },
   "confidence_stats": {
     "avg": 0.563,
