@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T07:21:11Z",
+  "timestamp": "2026-12-20T13:55:56Z",
   "context": {
     "holiday_phase": "christmas_period",
     "date": "2026-12-20",
-    "hour": 7
+    "hour": 13
   },
   "weather": {
-    "temperature_C": 7.21,
-    "windspeed_kmh": 3.6,
+    "temperature_C": 8.26,
+    "windspeed_kmh": 4.63,
     "condition": "Clouds"
   },
   "tfl": [
@@ -29,7 +29,7 @@
     {
       "name": "District",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "DLR",
@@ -105,16 +105,15 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 68,
+    "transit": 56,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 68,
+    "score": 56,
     "level": "Medium",
     "drivers": [
-      "Rush hour",
-      "1 disrupted lines",
+      "2 disrupted lines",
       "Holiday phase: christmas_period"
     ]
   }
