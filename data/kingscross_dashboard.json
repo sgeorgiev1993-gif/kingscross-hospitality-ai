@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-21T08:02:58Z",
+  "timestamp": "2026-12-21T18:22:26Z",
   "context": {
     "holiday_phase": "christmas_period",
     "date": "2026-12-21",
-    "hour": 8
+    "hour": 18
   },
   "weather": {
-    "temperature_C": 6.78,
-    "windspeed_kmh": 2.57,
-    "condition": "Clouds"
+    "temperature_C": 8.95,
+    "windspeed_kmh": 4.12,
+    "condition": "Rain"
   },
   "tfl": [
     {
@@ -19,17 +19,17 @@
     {
       "name": "Central",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Circle",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "District",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "DLR",
@@ -84,7 +84,7 @@
     {
       "name": "Victoria",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Waterloo & City",
@@ -105,16 +105,16 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 84,
+    "transit": 68,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 84,
-    "level": "High",
+    "score": 68,
+    "level": "Medium",
     "drivers": [
       "Rush hour",
-      "3 disrupted lines",
+      "1 disrupted lines",
       "Holiday phase: christmas_period"
     ]
   }

@@ -1,18 +1,5 @@
 [
   {
-    "timestamp": "2026-08-16T05:18:18Z",
-    "type": "prolonged_peak",
-    "severity": "medium",
-    "confidence": 0.86,
-    "persistence": "emerging",
-    "explanation": "Demand has stayed elevated for multiple consecutive runs, longer than baseline norm.",
-    "drivers": [
-      "transport_disruption",
-      "fair_weather"
-    ],
-    "__debug": "NEW_WRITER_ACTIVE"
-  },
-  {
     "timestamp": "2026-08-16T10:12:38Z",
     "type": "prolonged_peak",
     "severity": "medium",
@@ -6401,6 +6388,18 @@
       "holiday_phase:christmas_period",
       "transport_disruption",
       "fair_weather"
+    ],
+    "__debug": "NEW_WRITER_ACTIVE"
+  },
+  {
+    "timestamp": "2026-12-21T18:22:26Z",
+    "type": "volatile_demand",
+    "severity": "low",
+    "confidence": 0.45,
+    "persistence": "established",
+    "explanation": "Demand fluctuated sharply within a short window.",
+    "drivers": [
+      "holiday_phase:christmas_period"
     ],
     "__debug": "NEW_WRITER_ACTIVE"
   }
