@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-08-16T10:12:38Z",
-    "type": "prolonged_peak",
-    "severity": "medium",
-    "confidence": 0.86,
-    "persistence": "established",
-    "explanation": "Demand has stayed elevated for multiple consecutive runs, longer than baseline norm.",
-    "drivers": [
-      "transport_disruption",
-      "fair_weather"
-    ],
-    "__debug": "NEW_WRITER_ACTIVE"
-  },
-  {
-    "timestamp": "2026-08-16T20:10:12Z",
-    "type": "prolonged_peak",
-    "severity": "medium",
-    "confidence": 0.86,
-    "persistence": "established",
-    "explanation": "Demand has stayed elevated for multiple consecutive runs, longer than baseline norm.",
-    "drivers": [
-      "transport_disruption",
-      "fair_weather"
-    ],
-    "__debug": "NEW_WRITER_ACTIVE"
-  },
-  {
     "timestamp": "2026-08-17T00:38:00Z",
     "type": "prolonged_peak",
     "severity": "medium",
@@ -6400,6 +6374,34 @@
     "explanation": "Demand fluctuated sharply within a short window.",
     "drivers": [
       "holiday_phase:christmas_period"
+    ],
+    "__debug": "NEW_WRITER_ACTIVE"
+  },
+  {
+    "timestamp": "2026-12-22T01:05:21Z",
+    "type": "suppressed_demand",
+    "severity": "high",
+    "confidence": 0.62,
+    "persistence": "transient",
+    "explanation": "Demand is significantly below baseline for this hour (z\u2248-4.3).",
+    "drivers": [
+      "holiday_phase:christmas_period",
+      "transport_disruption",
+      "fair_weather"
+    ],
+    "__debug": "NEW_WRITER_ACTIVE"
+  },
+  {
+    "timestamp": "2026-12-22T01:05:21Z",
+    "type": "volatile_demand",
+    "severity": "low",
+    "confidence": 0.61,
+    "persistence": "established",
+    "explanation": "Demand fluctuated sharply within a short window.",
+    "drivers": [
+      "holiday_phase:christmas_period",
+      "transport_disruption",
+      "fair_weather"
     ],
     "__debug": "NEW_WRITER_ACTIVE"
   }

@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-21T18:22:26Z",
+  "timestamp": "2026-12-22T01:05:21Z",
   "context": {
     "holiday_phase": "christmas_period",
-    "date": "2026-12-21",
-    "hour": 18
+    "date": "2026-12-22",
+    "hour": 1
   },
   "weather": {
-    "temperature_C": 8.95,
-    "windspeed_kmh": 4.12,
-    "condition": "Rain"
+    "temperature_C": 6.63,
+    "windspeed_kmh": 5.1,
+    "condition": "Clouds"
   },
   "tfl": [
     {
@@ -19,7 +19,7 @@
     {
       "name": "Central",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Circle",
@@ -89,12 +89,12 @@
     {
       "name": "Waterloo & City",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Service Closed"
     },
     {
       "name": "Weaver",
       "mode": "overground",
-      "status": "Good Service"
+      "status": "Part Closure"
     },
     {
       "name": "Windrush",
@@ -105,16 +105,15 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 68,
+    "transit": 56,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 68,
+    "score": 56,
     "level": "Medium",
     "drivers": [
-      "Rush hour",
-      "1 disrupted lines",
+      "2 disrupted lines",
       "Holiday phase: christmas_period"
     ]
   }
