@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-22T08:10:47Z",
+  "timestamp": "2026-12-22T16:18:10Z",
   "context": {
     "holiday_phase": "christmas_period",
     "date": "2026-12-22",
-    "hour": 8
+    "hour": 16
   },
   "weather": {
-    "temperature_C": 4.34,
-    "windspeed_kmh": 3.6,
-    "condition": "Clear"
+    "temperature_C": 6.87,
+    "windspeed_kmh": 1.79,
+    "condition": "Clouds"
   },
   "tfl": [
     {
@@ -19,17 +19,17 @@
     {
       "name": "Central",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Circle",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "District",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "DLR",
@@ -39,7 +39,7 @@
     {
       "name": "Hammersmith & City",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Jubilee",
@@ -105,16 +105,16 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 68,
+    "transit": 100,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 68,
-    "level": "Medium",
+    "score": 100,
+    "level": "High",
     "drivers": [
       "Rush hour",
-      "1 disrupted lines",
+      "5 disrupted lines",
       "Holiday phase: christmas_period"
     ]
   }
