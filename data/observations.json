@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-03-08T05:36:46Z",
-    "context": {
-      "holiday_phase": "normal",
-      "date": "2026-03-08",
-      "hour": 5
-    },
-    "signals": {
-      "busyness": 100,
-      "transport_stress": 88,
-      "disrupted_lines": 11,
-      "events_count": 0,
-      "temperature_C": 7.43,
-      "weather_condition": "Clouds"
-    }
-  },
-  {
     "timestamp": "2026-03-08T06:30:47Z",
     "context": {
       "holiday_phase": "normal",
@@ -47996,6 +47980,22 @@
       "disrupted_lines": 18,
       "events_count": 0,
       "temperature_C": 6.41,
+      "weather_condition": "Clouds"
+    }
+  },
+  {
+    "timestamp": "2026-12-23T08:00:16Z",
+    "context": {
+      "holiday_phase": "christmas_period",
+      "date": "2026-12-23",
+      "hour": 8
+    },
+    "signals": {
+      "busyness": 44,
+      "transport_stress": 0,
+      "disrupted_lines": 0,
+      "events_count": 0,
+      "temperature_C": 8.68,
       "weather_condition": "Clouds"
     }
   }
