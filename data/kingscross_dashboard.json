@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-23T08:00:16Z",
+  "timestamp": "2026-12-23T15:36:40Z",
   "context": {
     "holiday_phase": "christmas_period",
     "date": "2026-12-23",
-    "hour": 8
+    "hour": 15
   },
   "weather": {
-    "temperature_C": 8.68,
-    "windspeed_kmh": 2.57,
+    "temperature_C": 11.73,
+    "windspeed_kmh": 7.72,
     "condition": "Clouds"
   },
   "tfl": [
@@ -39,7 +39,7 @@
     {
       "name": "Hammersmith & City",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Jubilee",
@@ -59,7 +59,7 @@
     {
       "name": "Metropolitan",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Severe Delays"
     },
     {
       "name": "Mildmay",
@@ -105,15 +105,15 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 60,
+    "transit": 56,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 60,
+    "score": 56,
     "level": "Medium",
     "drivers": [
-      "Rush hour",
+      "2 disrupted lines",
       "Holiday phase: christmas_period"
     ]
   }
