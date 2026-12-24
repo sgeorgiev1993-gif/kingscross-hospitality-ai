@@ -1,8 +1,8 @@
 {
   "total_anomalies": 500,
   "date_range": {
-    "start": "2026-08-18T00:37:26+00:00",
-    "end": "2026-12-24T16:00:01+00:00"
+    "start": "2026-08-18T03:35:18+00:00",
+    "end": "2026-12-24T21:05:09+00:00"
   },
   "by_type": {
     "volatile_demand": 401,
@@ -20,17 +20,17 @@
     "transient": 69
   },
   "peak_hours": {
-    "0": 33,
+    "0": 32,
     "1": 29,
     "2": 29,
-    "21": 28,
+    "21": 29,
     "23": 28,
     "11": 26
   },
   "top_drivers": {
     "fair_weather": 462,
     "transport_disruption": 437,
-    "holiday_phase:christmas_period": 19
+    "holiday_phase:christmas_period": 20
   },
   "confidence_stats": {
     "avg": 0.561,
