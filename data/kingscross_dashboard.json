@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-23T20:58:13Z",
+  "timestamp": "2026-12-24T01:09:18Z",
   "context": {
     "holiday_phase": "christmas_period",
-    "date": "2026-12-23",
-    "hour": 20
+    "date": "2026-12-24",
+    "hour": 1
   },
   "weather": {
-    "temperature_C": 11.71,
-    "windspeed_kmh": 6.69,
+    "temperature_C": 11.24,
+    "windspeed_kmh": 7.72,
     "condition": "Clouds"
   },
   "tfl": [
@@ -89,7 +89,7 @@
     {
       "name": "Waterloo & City",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Service Closed"
     },
     {
       "name": "Weaver",
@@ -105,15 +105,15 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 56,
+    "transit": 64,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 56,
+    "score": 64,
     "level": "Medium",
     "drivers": [
-      "2 disrupted lines",
+      "3 disrupted lines",
       "Holiday phase: christmas_period"
     ]
   }
