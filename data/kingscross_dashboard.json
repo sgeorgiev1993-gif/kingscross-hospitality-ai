@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-26T07:57:13Z",
+  "timestamp": "2026-12-26T14:37:29Z",
   "context": {
     "holiday_phase": "christmas_period",
     "date": "2026-12-26",
-    "hour": 7
+    "hour": 14
   },
   "weather": {
-    "temperature_C": 12.09,
-    "windspeed_kmh": 6.69,
+    "temperature_C": 11.81,
+    "windspeed_kmh": 11.4,
     "condition": "Clouds"
   },
   "tfl": [
     {
       "name": "Bakerloo",
       "mode": "tube",
-      "status": "Part Suspended"
+      "status": "Good Service"
     },
     {
       "name": "Central",
@@ -113,8 +113,7 @@
     "score": 100,
     "level": "High",
     "drivers": [
-      "Rush hour",
-      "12 disrupted lines",
+      "11 disrupted lines",
       "Holiday phase: christmas_period"
     ]
   }
