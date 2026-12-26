@@ -1,8 +1,8 @@
 {
   "total_anomalies": 500,
   "date_range": {
-    "start": "2026-08-18T05:19:32+00:00",
-    "end": "2026-12-25T21:44:38+00:00"
+    "start": "2026-08-19T03:37:16+00:00",
+    "end": "2026-12-26T01:54:57+00:00"
   },
   "by_type": {
     "volatile_demand": 399,
@@ -21,16 +21,16 @@
   },
   "peak_hours": {
     "0": 32,
+    "1": 30,
     "21": 30,
     "2": 29,
-    "1": 29,
     "23": 28,
     "11": 26
   },
   "top_drivers": {
     "fair_weather": 462,
     "transport_disruption": 437,
-    "holiday_phase:christmas_period": 22
+    "holiday_phase:christmas_period": 23
   },
   "confidence_stats": {
     "avg": 0.563,
@@ -42,8 +42,8 @@
     "most_common_driver": "fair_weather",
     "most_unstable_hours": [
       0,
-      21,
-      2
+      1,
+      21
     ],
     "data_quality_note": "Confidence reflects signal agreement, not ground truth. Seasonal period shows elevated volatility compared to normal weeks."
   }
