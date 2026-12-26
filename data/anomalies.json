@@ -1,18 +1,5 @@
 [
   {
-    "timestamp": "2026-08-19T05:19:36Z",
-    "type": "volatile_demand",
-    "severity": "low",
-    "confidence": 0.53,
-    "persistence": "established",
-    "explanation": "Demand fluctuated sharply within a short window.",
-    "drivers": [
-      "transport_disruption",
-      "fair_weather"
-    ],
-    "__debug": "NEW_WRITER_ACTIVE"
-  },
-  {
     "timestamp": "2026-08-19T06:25:09Z",
     "type": "volatile_demand",
     "severity": "low",
@@ -6410,6 +6397,20 @@
   },
   {
     "timestamp": "2026-12-26T14:37:29Z",
+    "type": "volatile_demand",
+    "severity": "low",
+    "confidence": 0.61,
+    "persistence": "established",
+    "explanation": "Demand fluctuated sharply within a short window.",
+    "drivers": [
+      "holiday_phase:christmas_period",
+      "transport_disruption",
+      "fair_weather"
+    ],
+    "__debug": "NEW_WRITER_ACTIVE"
+  },
+  {
+    "timestamp": "2026-12-26T19:12:19Z",
     "type": "volatile_demand",
     "severity": "low",
     "confidence": 0.61,
