@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-27T10:48:47Z",
+  "timestamp": "2026-12-27T17:10:46Z",
   "context": {
     "holiday_phase": "pre_nye",
     "date": "2026-12-27",
-    "hour": 10
+    "hour": 17
   },
   "weather": {
-    "temperature_C": 7.67,
+    "temperature_C": 10,
     "windspeed_kmh": 4.12,
     "condition": "Clouds"
   },
@@ -14,7 +14,7 @@
     {
       "name": "Bakerloo",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Central",
@@ -59,7 +59,7 @@
     {
       "name": "Metropolitan",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Mildmay",
@@ -84,7 +84,7 @@
     {
       "name": "Victoria",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Waterloo & City",
@@ -113,7 +113,8 @@
     "score": 100,
     "level": "High",
     "drivers": [
-      "8 disrupted lines",
+      "Rush hour",
+      "7 disrupted lines",
       "Holiday phase: pre_nye"
     ]
   }
