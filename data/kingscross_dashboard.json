@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T08:59:53Z",
+  "timestamp": "2026-12-28T19:51:39Z",
   "context": {
     "holiday_phase": "pre_nye",
     "date": "2026-12-28",
-    "hour": 8
+    "hour": 19
   },
   "weather": {
-    "temperature_C": 10.41,
-    "windspeed_kmh": 5.66,
+    "temperature_C": 8.26,
+    "windspeed_kmh": 6.17,
     "condition": "Clouds"
   },
   "tfl": [
@@ -19,7 +19,7 @@
     {
       "name": "Central",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Circle",
@@ -105,16 +105,15 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 100,
+    "transit": 88,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 100,
+    "score": 88,
     "level": "High",
     "drivers": [
-      "Rush hour",
-      "5 disrupted lines",
+      "6 disrupted lines",
       "Holiday phase: pre_nye"
     ]
   }
