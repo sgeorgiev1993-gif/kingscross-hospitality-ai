@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-29T10:14:14Z",
+  "timestamp": "2026-12-29T18:25:26Z",
   "context": {
     "holiday_phase": "pre_nye",
     "date": "2026-12-29",
-    "hour": 10
+    "hour": 18
   },
   "weather": {
-    "temperature_C": 9.38,
-    "windspeed_kmh": 4.12,
+    "temperature_C": 11.04,
+    "windspeed_kmh": 6.71,
     "condition": "Clouds"
   },
   "tfl": [
@@ -44,7 +44,7 @@
     {
       "name": "Jubilee",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Liberty",
@@ -105,15 +105,16 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 80,
+    "transit": 100,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 80,
+    "score": 100,
     "level": "High",
     "drivers": [
-      "5 disrupted lines",
+      "Rush hour",
+      "6 disrupted lines",
       "Holiday phase: pre_nye"
     ]
   }
