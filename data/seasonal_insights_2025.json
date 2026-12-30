@@ -1,23 +1,23 @@
 {
   "total_anomalies": 500,
   "date_range": {
-    "start": "2026-08-19T10:18:05+00:00",
-    "end": "2026-12-30T05:32:17+00:00"
+    "start": "2026-08-19T11:15:18+00:00",
+    "end": "2026-12-30T13:23:00+00:00"
   },
   "by_type": {
-    "volatile_demand": 398,
-    "prolonged_peak": 68,
+    "volatile_demand": 399,
+    "prolonged_peak": 67,
     "suppressed_demand": 34
   },
   "by_severity": {
-    "low": 398,
-    "medium": 97,
+    "low": 399,
+    "medium": 96,
     "high": 5
   },
   "by_persistence": {
-    "established": 358,
+    "established": 359,
     "emerging": 72,
-    "transient": 70
+    "transient": 69
   },
   "peak_hours": {
     "0": 32,
@@ -29,9 +29,9 @@
   },
   "top_drivers": {
     "fair_weather": 463,
-    "transport_disruption": 436,
+    "transport_disruption": 435,
     "holiday_phase:christmas_period": 26,
-    "holiday_phase:pre_nye": 3
+    "holiday_phase:pre_nye": 4
   },
   "confidence_stats": {
     "avg": 0.564,
