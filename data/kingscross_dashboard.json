@@ -1,119 +1,27 @@
 {
-  "timestamp": "2026-12-30T00:00:13Z",
+  "timestamp": "2026-12-30T05:32:17Z",
   "context": {
     "holiday_phase": "pre_nye",
     "date": "2026-12-30",
-    "hour": 0
+    "hour": 5
   },
   "weather": {
-    "temperature_C": 11.01,
-    "windspeed_kmh": 6.69,
+    "temperature_C": 9.35,
+    "windspeed_kmh": 4.63,
     "condition": "Clouds"
   },
-  "tfl": [
-    {
-      "name": "Bakerloo",
-      "mode": "tube",
-      "status": "Good Service"
-    },
-    {
-      "name": "Central",
-      "mode": "tube",
-      "status": "Minor Delays"
-    },
-    {
-      "name": "Circle",
-      "mode": "tube",
-      "status": "Good Service"
-    },
-    {
-      "name": "District",
-      "mode": "tube",
-      "status": "Part Closure"
-    },
-    {
-      "name": "DLR",
-      "mode": "dlr",
-      "status": "Good Service"
-    },
-    {
-      "name": "Hammersmith & City",
-      "mode": "tube",
-      "status": "Part Closure"
-    },
-    {
-      "name": "Jubilee",
-      "mode": "tube",
-      "status": "Good Service"
-    },
-    {
-      "name": "Liberty",
-      "mode": "overground",
-      "status": "Good Service"
-    },
-    {
-      "name": "Lioness",
-      "mode": "overground",
-      "status": "Good Service"
-    },
-    {
-      "name": "Metropolitan",
-      "mode": "tube",
-      "status": "Good Service"
-    },
-    {
-      "name": "Mildmay",
-      "mode": "overground",
-      "status": "Good Service"
-    },
-    {
-      "name": "Northern",
-      "mode": "tube",
-      "status": "Good Service"
-    },
-    {
-      "name": "Piccadilly",
-      "mode": "tube",
-      "status": "Part Closure"
-    },
-    {
-      "name": "Suffragette",
-      "mode": "overground",
-      "status": "Part Closure"
-    },
-    {
-      "name": "Victoria",
-      "mode": "tube",
-      "status": "Good Service"
-    },
-    {
-      "name": "Waterloo & City",
-      "mode": "tube",
-      "status": "Good Service"
-    },
-    {
-      "name": "Weaver",
-      "mode": "overground",
-      "status": "Good Service"
-    },
-    {
-      "name": "Windrush",
-      "mode": "overground",
-      "status": "Good Service"
-    }
-  ],
+  "tfl": [],
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 80,
+    "transit": 40,
     "leisure": 41,
     "dining": 36
   },
   "transit_pressure": {
-    "score": 80,
-    "level": "High",
+    "score": 40,
+    "level": "Low",
     "drivers": [
-      "5 disrupted lines",
       "Holiday phase: pre_nye"
     ]
   }
