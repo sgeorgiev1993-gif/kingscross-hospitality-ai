@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-31T08:46:51Z",
+  "timestamp": "2026-12-31T16:53:11Z",
   "context": {
     "holiday_phase": "nye",
     "date": "2026-12-31",
-    "hour": 8
+    "hour": 16
   },
   "weather": {
-    "temperature_C": 4.17,
-    "windspeed_kmh": 5.66,
-    "condition": "Clouds"
+    "temperature_C": 6.81,
+    "windspeed_kmh": 6.17,
+    "condition": "Rain"
   },
   "tfl": [
     {
       "name": "Bakerloo",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Central",
@@ -39,7 +39,7 @@
     {
       "name": "Hammersmith & City",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Minor Delays"
     },
     {
       "name": "Jubilee",
@@ -59,7 +59,7 @@
     {
       "name": "Metropolitan",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Good Service"
     },
     {
       "name": "Mildmay",
@@ -105,16 +105,16 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 92,
+    "transit": 84,
     "leisure": 47,
     "dining": 40
   },
   "transit_pressure": {
-    "score": 92,
+    "score": 84,
     "level": "High",
     "drivers": [
       "Rush hour",
-      "4 disrupted lines",
+      "3 disrupted lines",
       "Holiday phase: nye"
     ]
   }
