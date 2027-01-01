@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-31T22:25:20Z",
+  "timestamp": "2027-01-01T03:24:21Z",
   "context": {
-    "holiday_phase": "nye",
-    "date": "2026-12-31",
-    "hour": 22
+    "holiday_phase": "new_year_day",
+    "date": "2027-01-01",
+    "hour": 3
   },
   "weather": {
-    "temperature_C": 4.41,
-    "windspeed_kmh": 5.66,
-    "condition": "Clear"
+    "temperature_C": 3.33,
+    "windspeed_kmh": 4.12,
+    "condition": "Clouds"
   },
   "tfl": [
     {
@@ -19,7 +19,7 @@
     {
       "name": "Central",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Severe Delays"
     },
     {
       "name": "Circle",
@@ -59,12 +59,12 @@
     {
       "name": "Metropolitan",
       "mode": "tube",
-      "status": "Good Service"
+      "status": "Part Closure"
     },
     {
       "name": "Mildmay",
       "mode": "overground",
-      "status": "Reduced Service"
+      "status": "Good Service"
     },
     {
       "name": "Northern",
@@ -105,16 +105,16 @@
   "events": [],
   "venues": [],
   "clusters": {
-    "transit": 72,
-    "leisure": 47,
-    "dining": 40
+    "transit": 80,
+    "leisure": 35,
+    "dining": 30
   },
   "transit_pressure": {
-    "score": 72,
+    "score": 80,
     "level": "High",
     "drivers": [
-      "4 disrupted lines",
-      "Holiday phase: nye"
+      "5 disrupted lines",
+      "Holiday phase: new_year_day"
     ]
   }
 }
