@@ -1,20 +1,20 @@
 {
-  "timestamp": "2027-01-01T19:26:24Z",
+  "timestamp": "2027-01-02T00:58:54Z",
   "context": {
-    "holiday_phase": "new_year_day",
-    "date": "2027-01-01",
-    "hour": 19
+    "holiday_phase": "normal",
+    "date": "2027-01-02",
+    "hour": 0
   },
   "weather": {
-    "temperature_C": 2.32,
-    "windspeed_kmh": 2.24,
-    "condition": "Clear"
+    "temperature_C": 1.35,
+    "windspeed_kmh": 3.6,
+    "condition": "Clouds"
   },
   "tfl": [
     {
       "name": "Bakerloo",
       "mode": "tube",
-      "status": "Minor Delays"
+      "status": "Severe Delays"
     },
     {
       "name": "Central",
@@ -64,7 +64,7 @@
     {
       "name": "Mildmay",
       "mode": "overground",
-      "status": "Minor Delays"
+      "status": "Part Suspended"
     },
     {
       "name": "Northern",
@@ -113,8 +113,7 @@
     "score": 72,
     "level": "High",
     "drivers": [
-      "4 disrupted lines",
-      "Holiday phase: new_year_day"
+      "4 disrupted lines"
     ]
   }
 }
